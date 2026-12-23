@@ -1,0 +1,32 @@
+/* Presence hub */
+.hub-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-bottom:24px}
+.hub-card{background:var(--panel);border:1px solid var(--border);border-left:4px solid #555;
+  border-radius:18px;padding:27px 24px;transition:transform .36s,box-shadow .36s}
+.hub-card:hover{transform:translateY(-8px);box-shadow:0 26px 48px rgba(0,0,0,.5)}
+.hub-card.border-purple{border-left-color:var(--violet)}
+.hub-card.border-cyan{border-left-color:var(--cyan)}
+.hub-card.border-green{border-left-color:var(--green)}
+.hub-card.border-amber{border-left-color:var(--amber)}
+.hub-card h3{font-family:"Sora",sans-serif;font-size:17px;font-weight:800;margin-bottom:10px}
+.hub-card p{font-size:13px;line-height:1.78;color:var(--muted);margin-bottom:18px}
+.hub-card .mono{font-size:10px;letter-spacing:1.8px;color:#8a8a8a}
+.hub-panel{display:grid;grid-template-columns:280px 1fr;gap:0;background:var(--panel);
+  border:1px solid var(--border);border-radius:28px;overflow:hidden}
+.hub-cities{display:flex;flex-direction:column;gap:10px;padding:26px;border-right:1px solid var(--border)}
+.city-btn{padding:17px 20px;border-radius:16px;cursor:pointer;text-align:left;font-size:14.5px;font-weight:700;
+  color:#cfcfcf;background:#151515;border:1px solid #282828;transition:.3s}
+.city-btn:hover{transform:translateX(5px);color:#fff;border-color:#444}
+.city-btn.active{color:#fff;background:rgba(139,92,246,.18);border-color:var(--violet);
+  box-shadow:0 14px 30px rgba(139,92,246,.25)}
+.hub-detail{padding:38px 42px}
+.hub-detail .mono{font-size:11.5px;letter-spacing:2.6px;color:var(--cyan)}
+.hub-detail h3{font-family:"Sora",sans-serif;font-size:32px;font-weight:800;margin:12px 0 14px}
+.hub-detail>p{color:var(--muted);font-size:15px;line-height:1.88;max-width:640px}
+.hub-stats{display:flex;gap:44px;flex-wrap:wrap;margin:30px 0}
+.hub-stats strong{display:block;font-family:"Sora",sans-serif;font-size:34px;color:#fff}
+.hub-stats span{font-size:10.5px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:#9a9a9a}
+.hub-cta{display:inline-flex;align-items:center;gap:11px;margin-top:30px;padding:16px 32px;border-radius:999px;
+  color:#fff;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;
+  background:linear-gradient(100deg,#7c3aed,var(--pink));box-shadow:0 20px 40px rgba(124,58,237,.4);transition:.3s}
+.hub-cta:hover{transform:translateY(-4px);gap:16px}
+.hub-status{text-align:center;margin-top:24px;font-size:10.5px;letter-spacing:3px;color:#777}

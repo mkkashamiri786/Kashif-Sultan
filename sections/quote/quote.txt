@@ -1,0 +1,17 @@
+QUOTE + PILL BUTTONS
+====================
+
+HTML file : sections/quote/quote.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+“Creativity grows through dedication, learning and building something useful every day.”
+— Muhammad Kashif Sultan
+Hire Me
+Call Now
+Email Me
+YouTube
+Instagram
+My Projects

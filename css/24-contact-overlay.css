@@ -1,0 +1,140 @@
+/* Contact Interface — Contact click par khulta hai (light premium) */
+.contact-overlay{position:fixed;inset:0;z-index:3100;visibility:hidden}
+.contact-overlay.show{visibility:visible}
+.co-panel{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;color:#0d1512;
+  padding:18px 16px calc(70px + env(safe-area-inset-bottom,0px));
+  background:
+    radial-gradient(760px 380px at 90% -4%,rgba(34,211,238,.20),transparent 62%),
+    radial-gradient(700px 380px at 4% 16%,rgba(139,92,246,.16),transparent 60%),
+    linear-gradient(180deg,#f4faf6,#eef6f1 40%,#f7f5ef);
+  transform:translateY(48px);opacity:0;transition:transform .44s cubic-bezier(.2,.8,.25,1),opacity .36s}
+.contact-overlay.show .co-panel{transform:none;opacity:1}
+.co-panel>*{max-width:960px;margin-left:auto;margin-right:auto}
+.co-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.co-back{display:inline-flex;align-items:center;gap:9px;padding:11px 19px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(10,30,22,.14);background:rgba(255,255,255,.85);font-weight:800;font-size:13px;color:#0d1512;transition:.3s}
+.co-back:hover{background:#0d1512;color:#fff}
+.co-topbar-title{font-family:"Space Mono",monospace;font-size:10.5px;letter-spacing:3px;color:#5b6b62}
+.co-topbar-wa{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;border-radius:999px;
+  text-decoration:none;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(120deg,#25d366,#128c4a);
+  box-shadow:0 14px 30px rgba(37,211,102,.35)}
+.co-eyebrow{margin-top:34px;text-align:center;font-family:"Space Mono",monospace;font-size:11px;
+  letter-spacing:3.2px;color:#0e7490}
+.co-eyebrow.center{margin-top:0}
+.co-title{text-align:center;font-family:"Sora",sans-serif;font-weight:800;
+  font-size:clamp(34px,7vw,58px);line-height:1.05;margin:12px auto 14px;color:#08130e}
+.co-sub{text-align:center;color:#43534b;font-size:14.5px;line-height:1.8}
+.co-card{background:rgba(255,255,255,.88);border:1px solid rgba(10,30,22,.08);border-radius:28px;
+  padding:28px;box-shadow:0 26px 54px rgba(12,40,28,.10);backdrop-filter:blur(10px)}
+.co-profile{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.co-profile img{width:96px;height:96px;border-radius:26px;object-fit:cover;
+  border:3px solid #fff;box-shadow:0 16px 34px rgba(0,0,0,.18)}
+.co-profile-info{flex:1;min-width:220px}
+.co-profile-info h3{font-family:"Sora",sans-serif;font-size:23px}
+.co-profile-info p{color:#54655c;font-size:13.5px;line-height:1.7;margin-top:4px}
+.co-loc i{color:#e11d48}
+.co-available{display:inline-flex;align-items:center;gap:9px;padding:10px 17px;border-radius:999px;
+  background:#e7f8ee;color:#0b7a43;font-weight:800;font-size:12.5px;border:1px solid #b9eccb}
+.co-available i{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:availPulse 1.8s infinite}
+@keyframes availPulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}55%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.co-actions{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+.co-action{display:flex;align-items:center;gap:15px;padding:19px;border-radius:20px;text-decoration:none;
+  background:#fff;border:1px solid rgba(10,30,22,.09);color:#0d1512;transition:.3s}
+.co-action:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(12,40,28,.13)}
+.co-action>i{font-size:27px;color:#0e7490}
+.co-action span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.co-action strong{font-size:15px}.co-action small{color:#68776e;font-size:12.5px;word-break:break-all}
+.co-action.green{background:linear-gradient(125deg,#25d366,#0f9d58);color:#fff;border:0}
+.co-action.green>i{color:#fff}.co-action.green small{color:rgba(255,255,255,.88)}
+.co-h3{font-family:"Sora",sans-serif;font-size:20px;margin:38px auto 16px}
+.co-h3 small{color:#0e7490;font-size:12.5px}
+.co-h3.center{text-align:center}
+.co-quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.co-quick a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;text-decoration:none;
+  background:rgba(255,255,255,.85);border:1px solid rgba(10,30,22,.08);color:#22302a;
+  font-size:13.5px;font-weight:650;line-height:1.5;transition:.3s}
+.co-quick a:hover{transform:translateY(-3px);border-color:#25d366}
+.co-quick a>i:first-child{color:#128c4a;font-size:19px}
+.co-quick-arrow{margin-left:auto;color:#9db3a8;font-size:11px}
+.co-form-card{margin-top:38px;background:linear-gradient(170deg,#ffffff,#f2fbf5)}
+.co-form-title{text-align:center;font-family:"Sora",sans-serif;font-size:clamp(26px,5vw,40px);margin:10px 0}
+.co-form-sub{text-align:center;color:#54655c;font-size:14px;line-height:1.8;max-width:620px;margin:0 auto}
+.co-step{display:flex;align-items:center;gap:12px;font-family:"Sora",sans-serif;font-weight:800;
+  font-size:15.5px;margin:30px 0 16px}
+.co-step span{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#0d1512;color:#fff;font-size:13px}
+.co-fields{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.co-fields label{display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:800;
+  letter-spacing:1px;text-transform:uppercase;color:#54655c}
+.co-fields input,.co-form-card textarea{width:100%;padding:15px 17px;border-radius:16px;
+  border:1.5px solid rgba(10,30,22,.13);background:#fff;font-family:inherit;font-size:14.5px;color:#0d1512;
+  outline:none;transition:.25s;resize:vertical}
+.co-fields input:focus,.co-form-card textarea:focus{border-color:#128c4a;box-shadow:0 0 0 4px rgba(37,211,102,.16)}
+.co-services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.co-service{display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding:19px;cursor:pointer;
+  border-radius:19px;border:1.5px solid rgba(10,30,22,.11);background:#fff;text-align:left;
+  font-family:inherit;font-weight:750;font-size:14px;color:#22302a;line-height:1.45;transition:.28s}
+.co-service i{font-size:24px;color:#0e7490}
+.co-service:hover{transform:translateY(-3px)}
+.co-service.active{background:#0d1512;color:#fff;border-color:#0d1512;box-shadow:0 18px 38px rgba(0,0,0,.24)}
+.co-service.active i{color:#4ade80}
+.co-chip-label{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#54655c;margin:22px 0 11px}
+.co-chips{display:flex;flex-wrap:wrap;gap:10px}
+.co-chip{padding:11px 19px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:750;font-size:13px;
+  border:1.5px solid rgba(10,30,22,.13);background:#fff;color:#22302a;transition:.25s}
+.co-chip.active{background:linear-gradient(120deg,#25d366,#0f9d58);color:#fff;border-color:transparent;
+  box-shadow:0 12px 26px rgba(37,211,102,.34)}
+.co-preview{margin-top:24px;border-radius:20px;overflow:hidden;background:#05090d;
+  border:1px solid #16283c;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.co-preview-head{display:flex;align-items:center;gap:7px;padding:13px 17px;background:#0a1119;
+  color:#7dd3fc;font-family:"Space Mono",monospace;font-size:10.5px;letter-spacing:2px}
+.co-preview-head i{width:10px;height:10px;border-radius:50%;background:#f87171}
+.co-preview-head i:nth-child(2){background:#fbbf24}.co-preview-head i:nth-child(3){background:#34d399}
+.co-preview-head span{margin-left:8px}
+.co-preview pre{padding:19px;font-family:"Space Mono",monospace;font-size:13px;line-height:1.9;
+  color:#c9e7ff;white-space:pre-wrap;word-break:break-word}
+.co-submit{display:flex;align-items:center;justify-content:center;gap:11px;width:100%;margin-top:22px;
+  padding:19px;border:0;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:850;font-size:15.5px;
+  color:#fff;background:#0d1512;box-shadow:0 22px 44px rgba(0,0,0,.26);transition:.3s}
+.co-submit i{color:#4ade80;font-size:20px}
+.co-submit:hover{transform:translateY(-3px);background:#123524}
+.co-email-fallback{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:15px;
+  color:#0e7490;font-weight:800;font-size:13.5px;text-decoration:none}
+.co-two{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:34px}
+.co-card-h{font-family:"Sora",sans-serif;font-size:19px;margin-bottom:18px}
+.co-build{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.co-build li{display:flex;gap:10px;font-size:13.5px;color:#33413a;line-height:1.55}
+.co-build i{color:#128c4a;margin-top:2px}
+.co-socials{display:grid;gap:7px}
+.co-socials a{display:flex;align-items:center;gap:11px;padding:9px 13px;border-radius:13px;text-decoration:none;
+  background:#f6faf7;border:1px solid rgba(10,30,22,.07);color:#22302a;font-weight:700;font-size:13px;transition:.25s}
+.co-socials a:hover{transform:translateX(4px);border-color:#b9eccb}
+.co-socials i:first-child{font-size:16px;width:20px;text-align:center}
+.co-faqs{display:grid;gap:11px}
+.co-faq{background:rgba(255,255,255,.88);border:1px solid rgba(10,30,22,.08);border-radius:19px;overflow:hidden}
+.co-faq-q{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:19px 21px;
+  border:0;background:none;cursor:pointer;font-family:inherit;font-weight:800;font-size:14.5px;color:#0d1512;text-align:left}
+.co-faq-q i{transition:.3s;color:#0e7490}
+.co-faq.open .co-faq-q i{transform:rotate(180deg)}
+.co-faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease}
+.co-faq.open .co-faq-a{max-height:220px}
+.co-faq-a p{padding:0 21px 20px;color:#54655c;font-size:14px;line-height:1.85}
+.co-mission{margin-top:34px;padding:34px;border-radius:28px;color:#eaf6ef;
+  background:radial-gradient(520px 260px at 88% 0%,rgba(37,211,102,.28),transparent 62%),#07120d;
+  box-shadow:0 28px 56px rgba(4,20,12,.34)}
+.co-mission h3{font-family:"Sora",sans-serif;font-size:23px;margin-bottom:13px}
+.co-mission p{color:#b9cec2;font-size:14.5px;line-height:1.9;max-width:720px}
+.co-mission a{display:inline-flex;align-items:center;gap:10px;margin-top:21px;padding:15px 25px;border-radius:999px;
+  text-decoration:none;font-weight:850;font-size:13.5px;color:#04120a;
+  background:linear-gradient(120deg,#25d366,#4ade80)}
+.co-footer{text-align:center;margin-top:30px;font-family:"Space Mono",monospace;font-size:10px;
+  letter-spacing:2.4px;color:#7d8d84;line-height:1.9}
+@media(max-width:760px){
+  .co-actions,.co-quick,.co-two{grid-template-columns:1fr}
+  .co-fields{grid-template-columns:1fr}
+  .co-services{grid-template-columns:1fr 1fr}
+  .co-build{grid-template-columns:1fr}
+  .co-topbar-title{display:none}
+  .co-card{padding:22px}
+}
+@media(max-width:430px){.co-services{grid-template-columns:1fr}}

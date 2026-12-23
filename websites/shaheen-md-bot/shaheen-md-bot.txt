@@ -1,0 +1,10 @@
+SHAHEEN-MD WHATSAPP BOT
+=======================
+
+Website name : SHAHEEN-MD WhatsApp Bot
+Link         : (private project, public link nahi)
+Category     : Automation / Bot
+Kahan use hai: Projects, Gallery
+
+Link change karna ho to data/projects-data.js mein
+purana link dhoondh kar naya link likh dein.

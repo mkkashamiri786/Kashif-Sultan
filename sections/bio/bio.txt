@@ -1,0 +1,30 @@
+WHO IS KASHIF SULTAN (BIO)
+==========================
+
+HTML file : sections/bio/bio.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+Who is Kashif Sultan?
+Muhammad Kashif Sultan is the creative developer behind
+Shaheen TV Developers — a growing digital brand from Mirpur, Azad Kashmir,
+known for modern web design, AI tools, automation bots and media platforms.
+With 8+ years of experience and a community of 15.6K+ followers, he focuses on building
+digital products that are beautiful, useful and easy for everyone to use.
+🚀 What Kashif Builds
+Responsive, modern portfolio and business websites
+AI toolkit web apps and smart online tools
+WhatsApp / Telegram automation bots with admin panels
+Media platforms — Shaheen TV Official & Shaheen Sports TV
+Personal brands and social media identities
+🎯 Mission & Vision
+Keep learning, create useful digital products, and help individuals and brands
+build a strong, recognizable presence in the digital world.
+Web Development
+UI/UX
+AI Tools
+Automation
+Media
+Branding

@@ -1,0 +1,13 @@
+/* Gallery masonry — sirf images, koi title/text nahi.
+   Images data/gallery-data.js se aati hain. */
+.masonry{columns:4;column-gap:20px}
+.tile{position:relative;width:100%;margin:0 0 20px;border:0;border-radius:20px;overflow:hidden;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;color:#fff;break-inside:avoid;
+  box-shadow:0 24px 46px rgba(0,0,0,.45);transition:transform .42s cubic-bezier(.2,.8,.25,1),box-shadow .42s}
+.tile:hover{transform:translateY(-7px) scale(1.015);box-shadow:0 34px 62px rgba(0,0,0,.6)}
+/* Gallery image tile: natural height, koi overlay/text nahi */
+.gallery-item{display:block;padding:0;background:#111;line-height:0}
+.gallery-item:before,.gallery-item:after{content:none}
+.gallery-item img{position:static;width:100%;height:auto;display:block;object-fit:cover;
+  transition:transform .7s cubic-bezier(.2,.8,.25,1)}
+.gallery-item:hover img{transform:scale(1.07)}

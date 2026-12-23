@@ -1,0 +1,17 @@
+/* Bio */
+.wide-photo{width:100%;height:420px;object-fit:cover;object-position:top center;border-radius:28px;
+  border:1px solid #2a2a2a;box-shadow:0 36px 70px rgba(0,0,0,.55);margin-bottom:26px}
+.bio-card{position:relative;background:var(--panel);border:1px solid var(--border);border-radius:24px;
+  padding:32px 34px;margin-bottom:20px;overflow:hidden}
+.bio-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--orange),var(--pink),var(--violet),var(--cyan))}
+.bio-card p{color:var(--muted);font-size:15px;line-height:1.9;margin-bottom:14px}
+.bio-card p:last-child{margin-bottom:0}
+.bio-card p strong{color:#fff}
+.bio-card h3{font-family:"Sora",sans-serif;font-size:20px;font-weight:800;margin-bottom:17px}
+.bio-list{list-style:none}
+.bio-list li{color:var(--muted);font-size:15px;line-height:1.7;padding:9px 0 9px 30px;position:relative;
+  border-bottom:1px dashed #242424}
+.bio-list li:last-child{border-bottom:0}
+.bio-list li:before{content:"▸";position:absolute;left:4px;color:var(--orange);font-weight:800}
+.bio-card .chip-row{margin-top:20px}

@@ -1,0 +1,16 @@
+VISUALS GALLERY
+==============
+
+HTML file : sections/gallery/gallery.html
+Data file : data/gallery-data.js  <-- images yahan se add/remove karein
+
+Gallery mein sirf images hain, koi title/text nahi.
+- Nayi image add: data/gallery-data.js ki list mein ek line
+  likh dein:  "https://image-ka-link.jpg",
+  Har line ke akhir mein comma ( , ) lazmi hai.
+- Image remove: us image wali line delete kar dein.
+- Image change: us line mein link badal dein.
+Image par click karne se wo bari khul jati hai (lightbox),
+aage/peeche bhi ho sakta hai.
+Project cards yahan nahi hain — projects sirf Projects
+section mein hain.

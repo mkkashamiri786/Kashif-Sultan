@@ -1,0 +1,27 @@
+FAQ
+===
+
+HTML file : sections/faq/faq.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+F.A.Q
+Frequently Asked Questions
+Who is Muhammad Kashif Sultan?
+Muhammad Kashif Sultan is a creative developer and software engineer
+from Mirpur, Azad Kashmir, and the owner of Shaheen TV Developers. He builds modern
+websites, AI tools, automation bots and media platforms.
+What services does Kashif Sultan offer?
+Portfolio and business websites, UI/UX design, AI toolkit apps,
+WhatsApp/Telegram automation bots, content creation and complete digital brand setups.
+How can I order a website?
+Contact button dabayein, details bharein aur WhatsApp par bhej dein —
+click karein — ya direct call/email karein. Project ki details discuss karke kaam shuru ho jayega.
+Where is Kashif Sultan based?
+Mirpur, Azad Kashmir, Pakistan — aur online services pure Pakistan
+aur duniya bhar ke clients ke liye available hain.
+How can I contact Kashif Sultan?
+WhatsApp/Call: +92 305 8531203 • Email: mkkashamiri786@gmail.com •
+Ya neeche diye gaye social media links se connect karein.

@@ -1,0 +1,9 @@
+FACEBOOK
+========
+
+Platform: Facebook
+Link    : https://www.facebook.com/share/1CSmjz3Jmq/
+
+Link change karna ho to sections/contact/contact.html (footer icons),
+sections/quote/quote.html aur sections/cta/cta.html mein
+purana link dhoondh kar naya likh dein.

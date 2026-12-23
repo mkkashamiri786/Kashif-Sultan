@@ -1,0 +1,12 @@
+MY SKILLS — ALAG PAGE
+=====================
+
+Skills MAIN PAGE par show nahi hote.
+Skills sirf upar three-line (☰) menu mein hai —
+click karne se alag skills.html page khulta hai
+(preview mein alag Skills page-view khulta hai).
+Skills data/skills-data.js se aate hain.
+Skills page par saaf cards hain — kisi skill par
+click/tap karne se us ki detail screen khulti hai.
+Add/remove/detail wahan se change karein.
+Tafseel: EDIT-GUIDE-ROMAN-URDU.txt (section 2)

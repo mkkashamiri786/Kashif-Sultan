@@ -1,0 +1,38 @@
+<!-- User Reviews | Edit this file to change this section only -->
+<!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <p class="eyebrow center-eyebrow reveal">PUBLIC FEEDBACK</p>
+      <h2 class="center-heading reveal">User <span class="amber">Reviews</span></h2>
+      <p class="section-intro reveal">Kashif Sultan ke kaam ke baare mein apna review dein —
+        aapka feedback yahin nazar aayega.</p>
+      <div class="reviews-grid">
+        <form class="review-form reveal" id="reviewForm">
+          <h3>Write a Review</h3>
+          <label>Your Name
+            <input type="text" id="reviewName" placeholder="Apna naam likhein" maxlength="40" required>
+          </label>
+          <div class="star-row" id="starRow" role="radiogroup" aria-label="Rating">
+            <button type="button" data-star="1" aria-label="1 star">★</button>
+            <button type="button" data-star="2" aria-label="2 stars">★</button>
+            <button type="button" data-star="3" aria-label="3 stars">★</button>
+            <button type="button" data-star="4" aria-label="4 stars">★</button>
+            <button type="button" data-star="5" aria-label="5 stars">★</button>
+          </div>
+          <label>Your Review
+            <textarea id="reviewText" rows="4" placeholder="Apna review likhein..." maxlength="400" required></textarea>
+          </label>
+          <button class="review-submit" type="submit">Submit Review</button>
+          <p class="review-note" id="reviewNote"></p>
+        </form>
+        <div class="review-list" id="reviewList">
+          <article class="review-card reveal">
+            <div class="review-head"><span class="review-avatar"><i class="fas fa-user"></i></span>
+              <div><strong>Shaheen TV Community</strong><span>Welcome</span></div>
+              <span class="review-stars">★★★★★</span></div>
+            <p>&ldquo;Visitors ke reviews yahan appear honge. Pehla review aap dein!&rdquo;</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>

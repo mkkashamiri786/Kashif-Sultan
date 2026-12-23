@@ -1,0 +1,9 @@
+EMAIL
+=====
+
+Platform: Email
+Link    : mkkashamiri786@gmail.com
+
+Link change karna ho to sections/contact/contact.html (footer icons),
+sections/quote/quote.html aur sections/cta/cta.html mein
+purana link dhoondh kar naya likh dein.

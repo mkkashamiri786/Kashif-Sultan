@@ -1,0 +1,158 @@
+KASHIF SULTAN PORTFOLIO — COMPLETE FILE STRUCTURE (A TO Z)
+==========================================================
+
+📄 EDIT-GUIDE-ROMAN-URDU.txt
+📄 FILE-STRUCTURE.txt
+📄 README.txt
+📄 index.html  (main page — Skills is par nahi hai)
+📄 SEO-GUIDE-ROMAN-URDU.txt  (Google search guide)
+📄 robots.txt  (Google crawler ke liye)
+📄 sitemap.xml  (Google ko pages batane ke liye)
+📄 favicon.svg  (browser tab wala icon)
+📄 site.webmanifest
+📄 skills.html  (alag Skills page — ☰ menu se khulta hai)
+  📁 css/
+    📄 00-base.css
+    📄 01-preloader.css
+    📄 02-navigation.css
+    📄 03-hero.css
+    📄 04-quote.css
+    📄 05-dark-layout.css
+    📄 06-about.css
+    📄 07-skills.css
+    📄 09-bio.css
+    📄 10-projects.css
+    📄 13-gallery.css
+    📄 14-cta.css
+    📄 15-hub.css
+    📄 16-reviews.css
+    📄 17-faq.css
+    📄 18-contact-footer.css
+    📄 19-lightbox.css
+    📄 20-floating-buttons.css
+    📄 21-responsive.css
+    📄 22-bottom-nav.css
+    📄 23-skill-overlay.css
+    📄 24-contact-overlay.css
+    📄 25-drawer-menu.css
+    📄 26-skills-page.css
+    📄 README.txt
+  📁 data/
+    📄 README.txt
+    📄 about-data.js
+    📄 contact-data.js
+    📄 gallery-data.js
+    📄 projects-data.js
+    📄 skills-data.js
+  📁 images/
+    📁 projects/
+      📄 README.txt
+      📄 ai-toolkit.svg
+      📄 portfolio.svg
+      📄 shaheen-md-bot.svg
+      📄 shaheen-sports-tv.svg
+      📄 shaheen-tv.svg
+      📄 social-network.svg
+  📁 js/
+    📄 00-config.js
+    📄 01-navigation.js
+    📄 02-hero.js
+    📄 03-animations.js
+    📄 04-projects.js
+    📄 05-gallery-lightbox.js
+    📄 06-hub.js
+    📄 07-reviews.js
+    📄 08-faq.js
+    📄 09-scroll-ui.js
+    📄 10-boot.js
+    📄 11-skills.js
+    📄 12-contact.js
+    📄 13-about.js
+    📄 README.txt
+  📁 sections/
+    📁 about/
+      📄 about.html
+      📄 about.txt
+    📁 bio/
+      📄 bio.html
+      📄 bio.txt
+    📁 bottom-nav/
+      📄 bottom-nav.html
+      📄 bottom-nav.txt
+    📁 contact/
+      📄 contact.html
+      📄 contact.txt
+    📁 cta/
+      📄 cta.html
+      📄 cta.txt
+    📁 faq/
+      📄 faq.html
+      📄 faq.txt
+    📁 floating-buttons/
+      📄 floating-buttons.html
+      📄 floating-buttons.txt
+    📁 gallery/
+      📄 gallery.html
+      📄 gallery.txt
+    📁 hero/
+      📄 hero.html
+      📄 hero.txt
+    📁 hub/
+      📄 hub.html
+      📄 hub.txt
+    📁 lightbox/
+      📄 lightbox.html
+      📄 lightbox.txt
+    📁 navigation/
+      📄 navigation.html
+      📄 navigation.txt
+    📁 projects/
+      📄 projects.html
+      📄 projects.txt
+    📁 quote/
+      📄 quote.html
+      📄 quote.txt
+    📁 reviews/
+      📄 reviews.html
+      📄 reviews.txt
+    📁 skills/
+      📄 skills.html
+      📄 skills.txt
+  📁 social-links/
+    📄 README.txt
+    📁 email/
+      📄 email.txt
+    📁 facebook/
+      📄 facebook.txt
+    📁 instagram/
+      📄 instagram.txt
+    📁 phone/
+      📄 phone.txt
+    📁 snapchat/
+      📄 snapchat.txt
+    📁 tiktok/
+      📄 tiktok.txt
+    📁 twitter-x/
+      📄 twitter-x.txt
+    📁 whatsapp-channel/
+      📄 whatsapp-channel.txt
+    📁 whatsapp-chat/
+      📄 whatsapp-chat.txt
+    📁 youtube/
+      📄 youtube.txt
+  📁 websites/
+    📄 README.txt
+    📁 ai-toolkit-app/
+      📄 ai-toolkit-app.txt
+    📁 portfolio-website/
+      📄 portfolio-website.txt
+    📁 shaheen-md-bot/
+      📄 shaheen-md-bot.txt
+    📁 shaheen-sports-tv/
+      📄 shaheen-sports-tv.txt
+    📁 shaheen-tv-official/
+      📄 shaheen-tv-official.txt
+
+Note: Preview-Single-File.html zip ke andar alag se bhi hai
+(phone par direct open karne ke liye).
+Edit guide: EDIT-GUIDE-ROMAN-URDU.txt

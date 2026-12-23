@@ -1,0 +1,6 @@
+/* Floating buttons */
+.back-to-top{position:fixed;right:22px;bottom:calc(var(--bottom-nav-h) + 18px + env(safe-area-inset-bottom,0px));z-index:1900;width:52px;height:52px;border-radius:50%;
+  border:1px solid #3a3a3a;background:rgba(14,14,14,.85);backdrop-filter:blur(12px);color:var(--orange);
+  font-size:17px;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(16px);transition:.35s}
+.back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top:hover{background:var(--orange);color:#140a00}

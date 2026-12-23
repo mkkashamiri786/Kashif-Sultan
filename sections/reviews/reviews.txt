@@ -1,0 +1,21 @@
+USER REVIEWS
+============
+
+HTML file : sections/reviews/reviews.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+PUBLIC FEEDBACK
+User Reviews
+Kashif Sultan ke kaam ke baare mein apna review dein —
+aapka feedback yahin nazar aayega.
+Write a Review
+Your Name
+★
+Your Review
+Submit Review
+Shaheen TV Community Welcome
+★★★★★
+“Visitors ke reviews yahan appear honge. Pehla review aap dein!”

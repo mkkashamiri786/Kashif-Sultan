@@ -1,0 +1,24 @@
+/* Bottom Navigation — floating pill (screenshot style) */
+.bottom-nav{position:fixed;left:50%;transform:translateX(-50%);
+  bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:2000;
+  display:flex;align-items:center;gap:2px;width:min(560px,calc(100vw - 20px));
+  padding:10px 12px;border-radius:999px;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(18px) saturate(1.4);
+  border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 24px 54px rgba(0,0,0,.38),inset 0 1px 0 #fff}
+.bnav-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:8px 4px;border-radius:999px;text-decoration:none;color:#8a8f98;
+  font-size:11.5px;font-weight:700;letter-spacing:.2px;transition:.3s}
+.bnav-item i{font-size:20px}
+.bnav-item:hover{color:#111}
+.bnav-item.active{background:#eef1f4;color:#0b0f14;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.bnav-center{flex:0 0 auto;width:64px;height:64px;margin:-34px 6px 0;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;text-decoration:none;
+  background:radial-gradient(circle at 32% 28%,#3a4149,#14181d 68%);color:#fff;font-size:24px;
+  border:5px solid rgba(255,255,255,.92);
+  box-shadow:0 18px 38px rgba(0,0,0,.42);transition:transform .3s}
+.bnav-center:hover{transform:translateY(-4px) scale(1.05)}
+@media(max-width:420px){
+  .bnav-item{font-size:10.5px}.bnav-item i{font-size:18px}
+  .bnav-center{width:58px;height:58px;font-size:21px}
+}

@@ -1,0 +1,156 @@
+============================================================
+SEO GUIDE — GOOGLE SEARCH MEIN NAAM SE AANA
+Muhammad Kashif Sultan | Shaheen TV Developers
+============================================================
+
+Website ke andar SEO ka saara kaam kar diya gaya hai:
+- Title aur description mein aap ka pura naam
+  "Muhammad Kashif Sultan", kaam (Web Developer / AI
+  Automation) aur "Shaheen TV Developers, Mirpur AJK" hai.
+- Google ko naam, photo, social links aur skills samjhane
+  ke liye structured data (JSON-LD) lagaya hai.
+- robots.txt aur sitemap.xml banaye hain (Google ko
+  batane ke liye ke pages kaun se hain).
+- Facebook/WhatsApp par link share ho to photo + naam
+  ke sath preview aayega (Open Graph).
+
+Lekin Google mein aane ke liye neeche walay steps
+LAZMI hain. Sirf file banane se website Google mein
+nahi aati — pehle website internet par (hosting par)
+hona chahiye, phir Google ko batana padta hai.
+
+------------------------------------------------------------
+STEP 1: HOSTING PAR UPLOAD + APNA DOMAIN/LINK
+------------------------------------------------------------
+1. Zip extract karke TAMAM files/folders hosting par
+   upload karein (index.html, skills.html, robots.txt,
+   sitemap.xml, favicon.svg, site.webmanifest aur
+   css/js/data/sections folders — naam change na karein).
+2. Hosting se jo website ka link/domain mile, wo
+   mujhe bhej dein. Main canonical, sitemap aur baqi
+   jagah "YOUR-DOMAIN.com" ki jagah aap ka asal domain
+   daal kar updated zip de dunga. YE SAB SE ASAAN hai.
+3. Khud karna ho to in files mein "YOUR-DOMAIN.com"
+   dhoondh kar apne domain se badal dein:
+   - index.html
+   - skills.html
+   - robots.txt
+   - sitemap.xml
+   Maslan domain kashifsultan.com hai to
+   https://YOUR-DOMAIN.com/ ki jagah
+   https://kashifsultan.com/ likhein.
+
+NOTE: Apna khud ka domain (maslan kashifsultan.com)
+ho to Google mein naam se aana zyada asaan aur
+professional hota hai. Free hosting ke lambay link par
+bhi aa sakta hai, lekin mushkil zyada hoti hai.
+
+------------------------------------------------------------
+STEP 2: GOOGLE SEARCH CONSOLE MEIN WEBSITE ADD KAREIN
+------------------------------------------------------------
+Ye Google ki muft (free) service hai jo Google ko
+batati hai ke "meri website ye hai, isay search mein
+shamil karo".
+
+1. Phone/computer par ye website kholein:
+   https://search.google.com/search-console
+2. Apne Gmail account se login karein (wahi Gmail jo
+   website par diya hai to behtar hai).
+3. "Add property" par click karein.
+4. "URL prefix" wala option chunein aur apni website
+   ka pura link likhein, maslan:
+   https://kashifsultan.com/
+5. Verification ka tareeqa "HTML tag" chunein.
+   Google ek line dega, is tarah ki:
+   <meta name="google-site-verification" content="XXXX">
+6. Wo puri line copy karke mujhe bhej dein — main
+   index.html ke <head> mein sahi jagah laga kar
+   updated file de dunga. (Khud lagana ho to index.html
+   khol kar <head> ke andar, SEO wali comment ke neeche
+   paste karein, phir file hosting par dobara upload
+   karein.)
+7. Phir Search Console mein wapas ja kar "Verify"
+   dabayein. "Ownership verified" aa jaye to ho gaya.
+
+------------------------------------------------------------
+STEP 3: SITEMAP SUBMIT + INDEXING KI REQUEST
+------------------------------------------------------------
+1. Search Console ke left menu mein "Sitemaps" kholein.
+2. Wahan likhein:  sitemap.xml
+   aur "Submit" dabayein.
+3. Phir upar wali search bar (URL Inspection) mein
+   apni website ka link likhein:
+   https://kashifsultan.com/
+4. "Request Indexing" ka button dabayein.
+5. Yehi kaam skills page ke liye bhi karein:
+   https://kashifsultan.com/skills.html
+
+Is se Google ko pata chal jata hai ke website ko
+jald search mein shamil kare.
+
+------------------------------------------------------------
+STEP 4: SOCIAL PROFILES PAR WEBSITE KA LINK LAGAYEIN
+------------------------------------------------------------
+Google naam search karne par pehle wo profiles dikhata
+hai jo mazboot hon. Is liye:
+
+1. Facebook, Instagram, TikTok, YouTube, X aur Snapchat
+   — har profile ki bio mein apni website ka link
+   lagayein.
+2. Har jagah naam EK JAISA likhein:
+   "Muhammad Kashif Sultan"
+   (kahin sirf Kashif, kahin kuch aur — is se Google
+   confuse hota hai.)
+3. Bio mein ye bhi likhein: Web Developer |
+   Shaheen TV Developers | Mirpur AJK
+4. Profile photo har jagah ek jaisi rakhein (wahi jo
+   website par hai).
+
+Is se Google samjhega ke ye saari profiles aur website
+ek hi bande — Muhammad Kashif Sultan — ki hain, aur
+naam search karne par website upar aane ke chances
+barh jayenge.
+
+------------------------------------------------------------
+STEP 5: SACH BAAT — TIME LAGTA HAI
+------------------------------------------------------------
+- Google mein website aane mein kuch din se kuch
+  haftay lag sakte hain. Foran (usi din) aane ki
+  koi guarantee nahi hoti — ye Google ke hath mein hai.
+- Shuru mein naam search karne par aap ki Facebook/
+  Instagram profiles pehle aa sakti hain, website
+  neeche ya dusre page par. Ye normal hai.
+- Website par kabhi kabhi naya project/photo add
+  karte rahein aur social profiles par website ka link
+  share karte rahein — is se ranking behtar hoti hai.
+- "Muhammad Kashif Sultan" naam ke aur log bhi ho
+  sakte hain, is liye "Muhammad Kashif Sultan Shaheen
+  TV Developers" ya "Kashif Sultan Mirpur" search par
+  aap ki website sab se pehle aani chahiye.
+
+------------------------------------------------------------
+OPTIONAL: BING (MICROSOFT) PAR BHI
+------------------------------------------------------------
+Bing search ke liye bhi yehi kaam kar sakte hain:
+https://www.bing.com/webmasters
+Wahan Google Search Console se import ka option bhi
+hota hai, jis se dobara verification nahi karni padti.
+
+------------------------------------------------------------
+SHORT MEIN — AAP KO KYA KARNA HAI
+------------------------------------------------------------
+1. Zip hosting par upload karein.
+2. Website ka link/domain mujhe bhejein (main asal
+   domain har jagah daal dunga).
+3. Search Console mein property add karein, HTML tag
+   wala code mujhe bhejein (main laga dunga), phir
+   Verify karein.
+4. Sitemap submit + Request Indexing karein.
+5. Saari social profiles ki bio mein website link +
+   ek jaisa naam "Muhammad Kashif Sultan" lagayein.
+6. Kuch din intezar karein, phir Google par apna naam
+   search karke check karein.
+
+Koi step mushkil lage to screenshot bhej dein, main
+step by step samjha dunga.
+============================================================

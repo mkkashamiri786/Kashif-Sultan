@@ -1,0 +1,9 @@
+WHATSAPP CHAT
+=============
+
+Platform: WhatsApp Chat
+Link    : https://wa.me/923058531203
+
+Link change karna ho to sections/contact/contact.html (footer icons),
+sections/quote/quote.html aur sections/cta/cta.html mein
+purana link dhoondh kar naya likh dein.

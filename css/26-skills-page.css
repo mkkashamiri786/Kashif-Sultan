@@ -1,0 +1,17 @@
+/* Alag Skills page (skills.html) + preview page-view header */
+.skills-page{padding-top:132px}
+.skills-page-head{text-align:center;margin-bottom:14px}
+.skills-back{display:inline-flex;align-items:center;gap:10px;margin-bottom:30px;
+  padding:12px 22px;border-radius:999px;color:#fff;text-decoration:none;
+  font-size:13px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);
+  cursor:pointer;transition:.3s}
+.skills-back:hover{background:rgba(255,255,255,.16);transform:translateX(-4px)}
+.skills-eyebrow{color:var(--cyan);font-family:"Space Mono",monospace;font-size:12px;
+  font-weight:700;letter-spacing:4px;text-transform:uppercase;margin-bottom:16px}
+.skills-page-title{font-family:"Sora",sans-serif;font-size:clamp(32px,6vw,56px);
+  font-weight:800;line-height:1.12;color:#fff;margin-bottom:18px}
+.skills-page-title span{background:linear-gradient(100deg,var(--cyan),var(--violet),var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.skills-page-foot{text-align:center;color:#8a9a92;font-size:11px;font-weight:700;
+  letter-spacing:2.4px;text-transform:uppercase;padding:54px 20px 10px;line-height:2}

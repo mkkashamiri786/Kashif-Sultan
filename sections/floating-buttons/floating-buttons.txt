@@ -1,0 +1,10 @@
+BACK TO TOP (COMPONENT)
+===========================================
+
+HTML file : sections/floating-buttons/floating-buttons.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+

@@ -1,0 +1,19 @@
+NAVIGATION (FLOATING PILL MENU)
+===============================
+
+HTML file : sections/navigation/navigation.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+KASHIF SULTAN
+About
+Projects
+Gallery
+Contact
+
+Three-line (☰) drawer menu (hamesha visible):
+Home, About, Projects, Gallery, Skills, Contact
+Skills sirf isi ☰ menu mein hai — click par
+alag skills.html page khulta hai.

@@ -1,0 +1,10 @@
+GALLERY LIGHTBOX (COMPONENT)
+============================
+
+HTML file : sections/lightbox/lightbox.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+×

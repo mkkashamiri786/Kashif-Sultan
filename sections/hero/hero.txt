@@ -1,0 +1,21 @@
+HERO POSTER (LIGHT)
+===================
+
+HTML file : sections/hero/hero.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+by Muhammad Kashif Sultan
+Shaheen
+Creative Developer
+Software Engineer
+AI Visionary
+Digital Creator
+PORTFOLIO /
+CREATIVE SHOWCASE
+PROFILE:
+27 Years Old
+Based in Mirpur, AJK
+Available for Work

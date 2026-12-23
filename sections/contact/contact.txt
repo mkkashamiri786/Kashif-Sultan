@@ -1,0 +1,35 @@
+CONTACT + FOOTER
+================
+
+HTML file : sections/contact/contact.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+Connect With Me
+Project discuss karna hai ya sirf salam kehna hai —
+kisi bhi platform par message karein, jawab zaroor milega.
+Home
+•
+About
+•
+Skills
+•
+Projects
+•
+•
+•
+Gallery
+•
+Reviews
+•
+FAQ
+•
+Contact
++92 305 8531203
+•
+mkkashamiri786@gmail.com
+• Mirpur, AJK
+©
+MUHAMMAD KASHIF SULTAN • SHAHEEN TV DEVELOPERS • ALL RIGHTS RESERVED

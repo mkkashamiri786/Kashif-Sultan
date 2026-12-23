@@ -1,0 +1,197 @@
+============================================================
+  PORTFOLIO EDIT GUIDE — A TO Z (Roman Urdu)
+  Muhammad Kashif Sultan / Shaheen TV Developers
+============================================================
+
+SAB SE PEHLE SAMJHEIN:
+- Projects aur Skills HTML mein nahi hain — wo data/ folder
+  ki files se aate hain. Wahan edit karein, website khud
+  update ho jayegi. HTML/CSS chhoone ki zaroorat nahi.
+
+------------------------------------------------------------
+1) NAYA PROJECT ADD KARNA
+------------------------------------------------------------
+File kholein:  data/projects-data.js
+Kisi ek project ka pura block copy karein, maslan:
+
+  {
+    title: "Mera Naya Project",
+    category: "web",
+    catLabel: "Web • Website",
+    description: "Project ki chhoti si detail yahan likhein.",
+    image: "images/projects/meri-image.jpg",
+    link: "https://example.com",
+    icon: "fas fa-globe",
+    color: 1,
+    badge: ""
+  },
+
+- Block ko list ke andar paste karein.
+- Har block ke akhir mein comma ( , ) lazmi hai.
+- category: "web", "ai" ya "media" (filter ke liye).
+  Do categories bhi ho sakti hain: "ai web"
+- link na ho to link: "" kar dein aur badge mein
+  "Private Project" ya "Live Now" likh dein.
+- color: 1 se 6 tak koi number (cover ka rang).
+- icon: Font Awesome naam, maslan "fas fa-robot",
+  "fas fa-tv", "fab fa-whatsapp".
+
+PROJECT REMOVE KARNA:
+- data/projects-data.js mein us project ka pura
+  { ... } block delete kar dein. Bas.
+
+PROJECT IMAGE CHANGE KARNA:
+- Apni image images/projects/ folder mein rakhein.
+- data/projects-data.js mein us project ki line badlein:
+    image: "images/projects/meri-image.jpg"
+- Image ka size takreeban 800x450 (16:9) best hai.
+- Image na lagani ho to image: "" kar dein —
+  rang-biranga gradient + icon khud aa jayega.
+
+Projects section khud auto-slide hota rehta hai
+(left se right). Hover/touch/drag par ruk jata hai.
+
+------------------------------------------------------------
+2) SKILL ADD / REMOVE / CHANGE KARNA
+------------------------------------------------------------
+File kholein:  data/skills-data.js
+- Skills MAIN PAGE par show NAHI hote. Skills sirf
+  upar wale three-line (☰) menu mein hai — wahan
+  Skills par click karne se ALAG page (skills.html)
+  khulta hai, saari skills wahan dikhti hain.
+- Preview-Single-File.html mein bhi ☰ > Skills se
+  alag Skills page-view khulta hai (Back button se
+  wapas main page par aa jate hain).
+- Skills page par saaf skill cards dikhte hain.
+- Kisi skill par click karne se us ki detail screen
+  khulti hai — us detail ka data bhi yahin hai.
+- Nayi skill: ek { ... } block copy-paste karke
+  title, icon, short, level (0-100), description,
+  tools aur highlights badal dein.
+- Skill remove: us ka pura block delete kar dein.
+- tools mein naam + icon hota hai, maslan:
+    { name: "HTML5", icon: "fab fa-html5" }
+
+------------------------------------------------------------
+3) CONTACT SCREEN CHANGE KARNA
+------------------------------------------------------------
+File kholein:  data/contact-data.js
+- whatsapp: apna number country code ke sath,
+  sirf numbers mein, maslan "923058531203"
+- phoneDisplay: dikhne wala number "+92 305 8531203"
+- email: apni email
+- services: form mein select hone wali services
+  (nayi service = ek block copy-paste)
+- budgets / timelines: chips ki list badal sakte hain
+- quickInquiries: 1-tap WhatsApp sawal
+- socials: Connect With Us ke links
+- faqs: sawal-jawab ki list
+Contact button (neeche wala menu, upar wala menu,
+Hire Me) dabane se ye screen khulti hai. Form submit
+karne par details WhatsApp par aap ke number par aati hain.
+
+------------------------------------------------------------
+4) RANG (COLOR THEME) CHANGE KARNA
+------------------------------------------------------------
+File kholein:  css/00-base.css
+Upar :root mein rang hain, maslan:
+  --orange:#ff8a00;  --cyan:#22d3ee;  --violet:#8b5cf6;
+Sirf hex code badlein, puri website ka rang badal jayega.
+Hero ka halka rang: --mint:#e9f6f0;
+
+------------------------------------------------------------
+5) SOCIAL LINKS / WEBSITES CHANGE KARNA
+------------------------------------------------------------
+- social-links/ folder mein har platform ka alag
+  folder + .txt hai (reference ke liye).
+- Asal links in jaghon par hain:
+  * sections/contact/contact.html  (footer icons)
+  * data/contact-data.js           (contact screen)
+  * sections/hero/hero.html        (hero buttons)
+- Link badalte waqt dono jagah badlein (footer + contact).
+
+------------------------------------------------------------
+6) BOTTOM NAV (NEECHE WALA MENU) CHANGE KARNA
+------------------------------------------------------------
+File kholein:  sections/bottom-nav/bottom-nav.html
+- Items: Home, Projects, center gol </> button,
+  Gallery, Contact. (Skills yahan nahi hai —
+  wo sirf upar ☰ three-line menu mein hai.)
+- Naam ya icon badalna ho to yahin edit karein.
+- Center wala button home/top par le jata hai.
+- Design: css/22-bottom-nav.css
+
+------------------------------------------------------------
+7) PHOTO CHANGE KARNA
+------------------------------------------------------------
+Photo ka link in files mein hai, sab jagah replace karein:
+- sections/hero/hero.html
+- data/about-data.js (About Me ki 2 images — neeche dekhein)
+- sections/bio/bio.html
+- data/gallery-data.js (Gallery images)
+- sections/navigation/navigation.html
+- data/contact-data.js (photo wali line)
+- index.html (og:image wali line)
+
+ABOUT ME KI 2 IMAGES CHANGE KARNA:
+File kholein:  data/about-data.js
+- Sirf src: ke andar wala image link badal dein. Bas!
+- Pehli image front (bari), dusri back (peeche wali).
+- Teesri image add: ek { ... } block copy-paste karein,
+  akhir mein comma ( , ) lazmi hai.
+- Image remove: us ka pura block delete kar dein.
+- Apni image ibb.co ya postimg.cc par upload karke
+  direct link yahan paste kar dein.
+
+ABOUT ME KE INTERESTS ADD / REMOVE KARNA:
+File kholein:  data/about-data.js  (neeche ABOUT_INTERESTS wali list)
+- Ye interests About Me mein auto slider mein left-to-right
+  chalte rehte hain, hover/touch par ruk jate hain.
+- Naya interest add: list mein ek line likh dein, maslan
+  { label: "Video Editing", icon: "fas fa-video" },
+  Har line ke akhir mein comma ( , ) lazmi hai.
+- Interest remove: us ki puri line delete kar dein.
+- Naam change: label: ke andar wala naam badal dein.
+
+GALLERY IMAGES ADD / REMOVE KARNA (manually code likh kar):
+File kholein:  data/gallery-data.js
+Gallery mein sirf images hain, koi title/text nahi.
+- Nayi image add: list mein ek nayi line likh dein, maslan
+    "https://i.postimg.cc/xxxxxx/meri-nayi-image.jpg",
+  Link quotes ( " " ) ke andar ho aur har line ke akhir
+  mein comma ( , ) LAZMI hai.
+  Apni image ibb.co ya postimg.cc par upload karke us ka
+  direct link yahan paste kar dein.
+- Image remove: us image wali puri line delete kar dein.
+- Image change: us line mein purana link hata kar naya
+  link likh dein.
+- Images jis order mein list mein hain, gallery mein bhi
+  usi order mein dikhengi.
+
+------------------------------------------------------------
+8) SECTION KA TEXT CHANGE KARNA
+------------------------------------------------------------
+sections/ folder mein har section ka alag folder hai:
+  sections/about/about.html   -> About ka text
+  sections/faq/faq.html       -> Sawal jawab
+  sections/contact/contact.html -> Footer
+Har folder mein .txt file bhi hai jo batati hai ke
+us section mein kya hai.
+
+------------------------------------------------------------
+9) WEBSITE UPLOAD KARNA
+------------------------------------------------------------
+1. Zip extract karein.
+2. Andar ke TAMAM folders (sections, css, js, data,
+   images, social-links, websites), index.html AUR
+   skills.html hosting mein upload karein.
+   skills.html upload na ki to ☰ menu se Skills
+   page nahi khulega.
+3. Folder/file ke naam bilkul change na karein.
+4. Website hosting ke URL se open karein.
+   (index.html ko direct double-click karne se sections
+   load nahi honge — phone par dekhne ke liye
+   Preview-Single-File.html use karein.)
+
+NOTE: Passwords ya private keys in files mein kabhi
+na rakhein — ye sab public hota hai.

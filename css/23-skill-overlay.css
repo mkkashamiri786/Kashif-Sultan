@@ -1,0 +1,87 @@
+/* Skill Detail Overlay — sirf skill click par khulta hai */
+.skill-overlay{position:fixed;inset:0;z-index:3000;visibility:hidden}
+.skill-overlay.show{visibility:visible}
+.so-backdrop{position:absolute;inset:0;background:rgba(2,6,10,.78);backdrop-filter:blur(8px);
+  opacity:0;transition:opacity .35s}
+.skill-overlay.show .so-backdrop{opacity:1}
+.so-panel{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:26px 18px calc(60px + env(safe-area-inset-bottom,0px));
+  background:
+    radial-gradient(800px 420px at 85% -6%,color-mix(in srgb,var(--skill-color) 26%,transparent),transparent 62%),
+    radial-gradient(700px 400px at 8% 30%,rgba(139,92,246,.16),transparent 60%),
+    #04070c;
+  transform:translateY(46px);opacity:0;transition:transform .42s cubic-bezier(.2,.8,.25,1),opacity .35s}
+.skill-overlay.show .so-panel{transform:none;opacity:1}
+.so-panel>*{max-width:980px;margin-left:auto;margin-right:auto}
+.so-close{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;
+  cursor:pointer;border:1px solid var(--glass-border);background:var(--glass);color:#fff;
+  font-weight:800;font-size:13px;letter-spacing:.6px;transition:.3s}
+.so-close:hover{border-color:var(--skill-color);color:var(--skill-color)}
+.so-eyebrow{margin-top:30px;font-family:"Space Mono",monospace;font-size:11px;
+  letter-spacing:3.4px;color:var(--skill-color)}
+.so-title{font-family:"Sora",sans-serif;font-size:clamp(30px,6.4vw,54px);font-weight:800;
+  line-height:1.08;margin:12px auto 26px;color:#fff}
+.so-circuit{position:relative;height:270px;border-radius:var(--radius-lg);overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--skill-color) 42%,transparent);
+  background:
+    linear-gradient(rgba(120,200,255,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(120,200,255,.07) 1px,transparent 1px),
+    radial-gradient(420px 240px at 50% 52%,color-mix(in srgb,var(--skill-color) 30%,transparent),transparent 70%),
+    #060b14;
+  background-size:36px 36px,36px 36px,auto,auto}
+.so-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:112px;height:112px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:46px;color:#fff;background:radial-gradient(circle at 34% 28%,#2b3648,#0a101c 70%);
+  border:2px solid var(--skill-color);box-shadow:0 0 44px color-mix(in srgb,var(--skill-color) 65%,transparent);
+  animation:corePulse 3s ease-in-out infinite}
+@keyframes corePulse{0%,100%{box-shadow:0 0 30px color-mix(in srgb,var(--skill-color) 45%,transparent)}
+  50%{box-shadow:0 0 62px color-mix(in srgb,var(--skill-color) 80%,transparent)}}
+.so-node{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--skill-color);
+  box-shadow:0 0 16px var(--skill-color)}
+.so-node.n1{left:12%;top:22%}.so-node.n2{right:13%;top:18%}
+.so-node.n3{left:16%;bottom:18%}.so-node.n4{right:11%;bottom:24%}
+.so-line{position:absolute;height:1px;background:linear-gradient(90deg,transparent,var(--skill-color),transparent);opacity:.65}
+.so-line.l1{left:13%;top:24%;width:34%;transform:rotate(16deg)}
+.so-line.l2{right:14%;top:20%;width:34%;transform:rotate(-14deg)}
+.so-line.l3{left:17%;bottom:20%;width:32%;transform:rotate(-15deg)}
+.so-line.l4{right:12%;bottom:26%;width:34%;transform:rotate(13deg)}
+.so-chip{position:absolute;padding:7px 13px;border-radius:999px;font-size:11px;font-weight:800;
+  letter-spacing:.8px;color:#dff4ff;background:rgba(8,18,30,.82);
+  border:1px solid color-mix(in srgb,var(--skill-color) 55%,transparent)}
+.so-chip.c1{left:6%;top:44%}.so-chip.c2{right:6%;top:42%}.so-chip.c3{left:50%;bottom:9%;transform:translateX(-50%)}
+.so-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.so-card{background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+  border:1px solid var(--glass-border);border-radius:var(--radius-lg);padding:26px}
+.so-card h3{font-family:"Sora",sans-serif;font-size:17px;margin-bottom:15px;color:#fff}
+.so-card h3 i{color:var(--skill-color);margin-right:9px}
+.so-card p{color:var(--muted);font-size:14px;line-height:1.85}
+.so-bar-row{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:12.5px;color:#cfd8e3}
+.so-bar-row span:first-child{flex:0 0 118px}
+.so-bar-row strong{color:var(--skill-color);min-width:42px;text-align:right}
+.so-bar{flex:1;height:7px;border-radius:99px;background:#1b2432;overflow:hidden}
+.so-bar span{display:block;height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--skill-color),#fff6);animation:barGrow 1.1s ease both}
+@keyframes barGrow{from{width:0}}
+.so-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.so-tool{display:flex;flex-direction:column;align-items:center;gap:9px;padding:18px 8px;
+  border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--glass-border);
+  font-size:12px;font-weight:700;color:#e6eef7;text-align:center;transition:.3s}
+.so-tool i{font-size:26px;color:var(--skill-color)}
+.so-tool:hover{transform:translateY(-4px);border-color:var(--skill-color)}
+.so-highlights{list-style:none;display:grid;gap:13px}
+.so-highlights li{display:flex;gap:11px;color:#dbe4ef;font-size:14px;line-height:1.65}
+.so-highlights i{color:var(--skill-color);margin-top:3px}
+.so-terminal pre{background:#02060b;border:1px solid #16283c;border-radius:16px;padding:18px;
+  font-family:"Space Mono",monospace;font-size:12.5px;line-height:1.95;color:#c9e7ff;
+  overflow-x:auto;white-space:pre-wrap}
+.t-green{color:#4ade80}.t-cyan{color:#22d3ee}.t-dim{color:#5b7186}
+.so-cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:15px 26px;
+  border-radius:999px;text-decoration:none;color:#04120a;font-weight:800;font-size:13.5px;
+  background:linear-gradient(120deg,#25d366,#4ade80);box-shadow:0 16px 36px rgba(37,211,102,.35);transition:.3s}
+.so-cta:hover{transform:translateY(-3px)}
+@media(max-width:760px){
+  .so-grid{grid-template-columns:1fr}
+  .so-circuit{height:230px}.so-chip.c1{left:4%}.so-chip.c2{right:4%}
+  .so-tools{grid-template-columns:repeat(2,1fr)}
+  .so-bar-row span:first-child{flex-basis:92px}
+}

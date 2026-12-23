@@ -1,0 +1,11 @@
+FEATURED PROJECTS (AUTO-SLIDE SLIDER)
+=====================================
+
+Projects data/projects-data.js se aate hain.
+Add/remove/image/link wahan se change karein —
+HTML edit karne ki zaroorat nahi.
+Tafseel: EDIT-GUIDE-ROMAN-URDU.txt (section 1)
+
+Slider khud left se right slide hota hai, hover/touch/
+drag par rukta hai. Filter buttons (All/Web/AI/Media)
+slider ko dobara banate hain.

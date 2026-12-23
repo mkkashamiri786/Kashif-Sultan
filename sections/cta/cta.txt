@@ -1,0 +1,20 @@
+BIG WHATSAPP CTA
+================
+
+HTML file : sections/cta/cta.html
+Is section ka text/links change karne ke liye upar wali HTML file edit karein.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+● DIRECT OWNER DESK • WHATSAPP: 0305 8531203
+Ready to Build Your Next
+High-Impact Project?
+Connect directly with Muhammad Kashif Sultan for modern websites,
+AI tools, automation bots and complete digital brand setups.
+⚡ Fast WhatsApp Reply
+🚀 8+ Projects Delivered
+👥 15.6K+ Community
+View Projects
+Chat on WhatsApp
+Send Email

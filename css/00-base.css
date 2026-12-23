@@ -1,0 +1,35 @@
+/* Muhammad Kashif Sultan — Shaheen TV Developers
+   Editorial light hero + dark empire portfolio */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --mint:#e9f6f0;--mint-2:#d9efe3;--ink:#07231c;
+  --black:#050505;--panel:#101010;--panel-2:#141414;--border:#232323;
+  --text:#f5f5f5;--muted:#b4b4b4;
+  --orange:#ff8a00;--amber:#f5b301;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#ec4899;--green:#22c55e;
+}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{font-family:"Inter",system-ui,sans-serif;background:#dcefe4;color:var(--text);overflow-x:hidden}
+::selection{background:var(--orange);color:#140a00}
+a{-webkit-tap-highlight-color:transparent}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::-webkit-scrollbar{width:9px}
+::-webkit-scrollbar-track{background:#0a0a0a}
+::-webkit-scrollbar-thumb{background:#2c2c2c;border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--orange)}
+/* --- Theme upgrade: premium variables (rang yahan se badlein) --- */
+:root{
+  --grad-main:linear-gradient(100deg,#0891b2,var(--violet),var(--pink));
+  --grad-warm:linear-gradient(100deg,var(--orange),var(--amber));
+  --glass:rgba(255,255,255,.06);--glass-border:rgba(255,255,255,.12);
+  --glow-cyan:0 18px 44px rgba(34,211,238,.28);
+  --radius-lg:26px;--bottom-nav-h:86px;
+}
+body{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px))}
+.dark{background:
+  radial-gradient(900px 480px at 12% -4%,rgba(139,92,246,.16),transparent 60%),
+  radial-gradient(820px 460px at 92% 6%,rgba(34,211,238,.13),transparent 60%),
+  radial-gradient(700px 420px at 50% 108%,rgba(236,72,153,.10),transparent 60%),
+  var(--black)}
+.section{scroll-margin-top:96px}
+body.so-open,body.co-open{overflow:hidden}

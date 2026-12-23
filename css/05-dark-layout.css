@@ -1,0 +1,31 @@
+/* ===== Dark world ===== */
+.dark{background:var(--black);margin-top:14px;border-radius:42px 42px 0 0;position:relative;overflow:hidden}
+.dark:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(800px 420px at 12% 0%,rgba(255,138,0,.07),transparent 60%),
+             radial-gradient(900px 500px at 92% 34%,rgba(139,92,246,.08),transparent 60%),
+             radial-gradient(800px 460px at 8% 72%,rgba(34,211,238,.06),transparent 60%)}
+.section{position:relative;padding:104px 0}
+.container{width:min(1240px,calc(100% - 44px));margin:0 auto;position:relative}
+.container.narrow{width:min(900px,calc(100% - 44px))}
+.center{text-align:center}
+.eyebrow{font-family:"Space Mono",monospace;font-size:12px;font-weight:700;letter-spacing:4px;color:#9a9a9a;margin-bottom:16px}
+.center-eyebrow{text-align:center}
+.orange{color:var(--orange)}.amber{color:var(--amber)}.cyan{color:var(--cyan)}
+.gradient-text{background:linear-gradient(95deg,var(--cyan),var(--violet),var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.section-heading{font-family:"Sora",sans-serif;font-size:clamp(32px,5vw,52px);font-weight:800;
+  line-height:1.14;letter-spacing:-.02em;margin-bottom:24px}
+.center-heading{font-family:"Sora",sans-serif;font-size:clamp(32px,5vw,52px);font-weight:800;
+  letter-spacing:-.02em;text-align:center;margin-bottom:48px;display:flex;align-items:center;justify-content:center;gap:18px}
+.center-heading .rule{height:3px;width:52px;border-radius:3px;background:var(--orange);flex-shrink:0}
+.section-intro{text-align:center;color:var(--muted);font-size:15.5px;line-height:1.85;
+  max-width:680px;margin:-28px auto 46px}
+.reveal{opacity:0;transform:translateY(30px);filter:blur(5px);
+  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.25,1),filter .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0);filter:blur(0)}
+.chip-row{display:flex;flex-wrap:wrap;gap:10px}
+.chip-row span{padding:9px 17px;border-radius:999px;font-size:12.5px;font-weight:600;color:#dcdcdc;
+  background:#141414;border:1px solid #2a2a2a;transition:.28s;cursor:default}
+.chip-row span:hover{transform:translateY(-4px);border-color:var(--orange);color:#fff;
+  box-shadow:0 12px 24px rgba(255,138,0,.22)}
+.mono{font-family:"Space Mono",monospace}

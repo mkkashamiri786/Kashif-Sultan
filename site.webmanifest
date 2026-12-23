@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Kashif Sultan \u2014 Shaheen TV Developers",
+  "short_name": "Kashif Sultan",
+  "description": "Muhammad Kashif Sultan (Kashif Sultan), web developer & AI automation developer from Mirpur AJK, owner of Shaheen TV Developers. Websites, AI tools & bots.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

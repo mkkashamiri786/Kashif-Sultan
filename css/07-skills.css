@@ -1,0 +1,32 @@
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.skill-card{background:var(--panel);border:1px solid var(--border);border-radius:20px;
+  padding:32px 24px;text-align:center;transition:transform .38s cubic-bezier(.2,.8,.25,1),border-color .38s,box-shadow .38s}
+.skill-card:hover{transform:translateY(-10px);border-color:rgba(255,138,0,.7);
+  box-shadow:0 28px 50px rgba(255,138,0,.17)}
+.skill-card i{font-size:36px;color:var(--orange);margin-bottom:19px;display:inline-block;
+  transition:transform .42s cubic-bezier(.2,.8,.25,1)}
+.skill-card:hover i{transform:scale(1.2) rotate(-7deg)}
+.skill-card h3{font-family:"Sora",sans-serif;font-size:17px;font-weight:800;margin-bottom:10px}
+.skill-card p{font-size:13px;line-height:1.75;color:var(--muted)}
+.gradient-pill{display:inline-flex;align-items:center;gap:12px;margin-top:46px;padding:18px 40px;border-radius:999px;
+  color:#fff;text-decoration:none;font-size:14px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  background:linear-gradient(100deg,#0891b2,var(--violet),var(--pink));background-size:210% auto;
+  box-shadow:0 22px 44px rgba(139,92,246,.42);animation:gradMove 5s ease infinite;transition:transform .3s}
+.gradient-pill:hover{transform:translateY(-4px) scale(1.03)}
+@keyframes gradMove{0%,100%{background-position:0 center}50%{background-position:100% center}}
+/* --- Skill cards (click par detail khulti hai) --- */
+.skills-hint{text-align:center;color:var(--muted);font-size:13.5px;margin:-16px 0 34px}
+.skills-hint i{color:var(--orange);margin-right:7px;animation:tapHint 1.8s ease-in-out infinite}
+@keyframes tapHint{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+button.skill-card{font-family:inherit;color:var(--text);cursor:pointer;width:100%}
+.skill-card{position:relative;overflow:hidden}
+.skill-card:before{content:"";position:absolute;inset:0;opacity:0;transition:.4s;
+  background:radial-gradient(320px 200px at 50% 0%,var(--skill-color,#ff8a00),transparent 70%)}
+.skill-card:hover:before{opacity:.16}
+.skill-card>i{color:var(--skill-color,var(--orange))}
+.skill-level{display:block;height:6px;border-radius:99px;background:#222;margin:18px 0 14px;overflow:hidden}
+.skill-level span{display:block;height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--skill-color,#ff8a00),#fff3);transition:width 1s ease}
+.skill-tap{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;
+  letter-spacing:1.2px;text-transform:uppercase;color:var(--skill-color,var(--orange))}

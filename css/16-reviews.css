@@ -1,0 +1,35 @@
+/* Reviews */
+.reviews-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:22px;align-items:start}
+.review-form{background:var(--panel);border:1px solid var(--border);border-radius:26px;padding:34px}
+.review-form h3{font-family:"Sora",sans-serif;font-size:21px;font-weight:800;margin-bottom:24px}
+.review-form label{display:block;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;
+  color:#cfcfcf;margin-bottom:18px}
+.review-form input,.review-form textarea{width:100%;margin-top:10px;padding:15px 17px;border-radius:14px;
+  background:#0b0b0b;border:1px solid #2c2c2c;color:#fff;font-family:inherit;font-size:14.5px;
+  text-transform:none;letter-spacing:0;resize:vertical;transition:border-color .3s,box-shadow .3s}
+.review-form input:focus,.review-form textarea:focus{outline:none;border-color:var(--amber);
+  box-shadow:0 0 0 4px rgba(245,179,1,.14)}
+.star-row{display:flex;gap:7px;margin:-4px 0 20px}
+.star-row button{background:none;border:0;cursor:pointer;font-size:36px;line-height:1;color:#3a3a3a;
+  transition:transform .25s,color .25s;padding:0 2px}
+.star-row button:hover{transform:scale(1.22) rotate(-8deg)}
+.star-row button.on{color:var(--amber);text-shadow:0 0 18px rgba(245,179,1,.55)}
+.review-submit{width:100%;padding:17px;border:0;border-radius:16px;cursor:pointer;
+  font-size:14px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#1a1200;
+  background:linear-gradient(100deg,var(--amber),#ff8a00);box-shadow:0 20px 40px rgba(245,179,1,.3);transition:.3s}
+.review-submit:hover{transform:translateY(-4px);box-shadow:0 26px 48px rgba(245,179,1,.42)}
+.review-note{margin-top:14px;font-size:13px;color:#4ade80;min-height:1.2em;text-align:center}
+.review-list{display:flex;flex-direction:column;gap:17px}
+.review-card{background:var(--panel);border:1px solid var(--border);border-radius:24px;padding:27px 29px;
+  transition:transform .36s,border-color .36s}
+.review-card:hover{transform:translateY(-6px);border-color:rgba(245,179,1,.55)}
+.review-card.new{animation:reviewIn .65s cubic-bezier(.2,.8,.25,1) both}
+@keyframes reviewIn{from{opacity:0;transform:translateY(26px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.review-head{display:flex;align-items:center;gap:15px;margin-bottom:15px}
+.review-avatar{width:52px;height:52px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;
+  justify-content:center;font-size:20px;color:#1a1200;background:linear-gradient(140deg,var(--amber),#ff8a00)}
+.review-head div{flex:1;min-width:0}
+.review-head strong{display:block;font-size:15.5px;overflow-wrap:anywhere}
+.review-head div span{font-size:12px;color:#8a8a8a}
+.review-stars{color:var(--amber);font-size:15px;letter-spacing:2px;white-space:nowrap}
+.review-card p{color:var(--muted);font-size:14.5px;line-height:1.85;font-style:italic;overflow-wrap:anywhere}

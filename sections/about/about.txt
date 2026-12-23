@@ -1,0 +1,53 @@
+ABOUT ME
+========
+
+HTML file : sections/about/about.html
+Is section ka text change karne ke liye upar wali HTML file edit karein.
+
+ABOUT IMAGES (2 photos, collage style):
+- Images data/about-data.js se aati hain.
+- Image change karna: us file mein sirf src: wala link badal dein.
+- Pehli image front (bari), dusri back (peeche wali) dikhti hai.
+- Teesri image add: ek { ... } block copy-paste karein.
+- Image remove: us ka pura block delete kar dein.
+- Website par gol swap button se dono photos ki jagah
+  badal sakti hai, image par click se bari image khulti hai.
+INTERESTS (auto slider, left-to-right khud chalta hai):
+- Interests data/about-data.js ke ABOUT_INTERESTS se aate hain.
+- Naya interest add: list mein ek line likh dein, maslan
+  { label: "Video Editing", icon: "fas fa-video" },
+- Interest remove: us ki puri line delete kar dein.
+- Naam change: label: ke andar wala naam badal dein.
+- Slider hover/touch par ruk jata hai.
+Ye .txt file sirf parhne/reference ke liye hai, website isay load nahi karti.
+
+--- SECTION KA TEXT ---
+
+Shaheen
+TV
+EST. MIRPUR AJK
+0+
+Years
+Experience
+— ABOUT ME
+Creative Developer &
+Digital Architect
+I am Muhammad Kashif Sultan , a creative developer and software
+engineer from Mirpur, Azad Kashmir, and the owner of Shaheen TV Developers .
+I build modern websites, useful AI tools and digital media platforms that help people
+and brands grow online.
+My goal is simple: combine technology and creativity to create attractive,
+fast and functional digital experiences — and build a recognizable digital identity
+through consistent work, learning and innovation.
+0+ Projects
+0K Followers
+0+ Platforms
+INTERESTS
+Web Development
+UI / UX Design
+AI Tools
+Automation Bots
+Content Creation
+Branding
+Social Media
+Creative Thinking

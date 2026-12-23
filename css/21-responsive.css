@@ -1,0 +1,57 @@
+/* Responsive */
+@media(max-width:1080px){
+  .skills-grid,.hub-cards{grid-template-columns:repeat(2,1fr)}
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+  .masonry{columns:3}
+  .about-grid{gap:48px}
+}
+@media(max-width:900px){
+  /* Mobile par top links nahi — three-line (☰) drawer menu use hota hai */
+  .nav-links{display:none}
+  .about-grid,.reviews-grid{grid-template-columns:1fr}
+  .about-photos{max-width:520px;margin:0 auto;width:100%}
+  .hub-panel{grid-template-columns:1fr}
+  .hub-cities{flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--border)}
+  .city-btn{flex:1;min-width:128px;text-align:center}
+  .city-btn:hover{transform:translateY(-3px)}
+  .big-cta{padding:54px 36px}
+}
+@media(max-width:620px){
+  .section{padding:76px 0}
+  .hero-wrap{padding:8px 8px 0}
+  .hero{border-radius:32px;min-height:calc(100svh - 8px)}
+  .hero-by{top:104px;letter-spacing:3px}
+  .hero-role{font-size:9.5px;letter-spacing:1.7px}
+  .role-tl{top:150px;left:16px}.role-tr{top:150px;right:16px}
+  .role-ml{left:14px}.role-mr{right:14px}
+  .hero-photo{margin-top:138px}
+  .hero-photo img{width:min(340px,82vw);height:min(470px,56svh)}
+  .hero-corner{bottom:24px;font-size:9.5px}
+  .hero-corner-bl{left:18px}.hero-corner-br{right:18px}
+  .scroll-hint{display:none}
+  .quote-block{padding:56px 20px 66px;border-radius:0 0 32px 32px}
+  .skills-grid,.hub-cards,.projects-grid{grid-template-columns:1fr}
+  .masonry{columns:2;column-gap:14px}
+  .tile{margin-bottom:14px;border-radius:16px}
+  .h-short{height:150px}.h-mid{height:215px}.h-tall{height:300px}
+  .about-photos{min-height:470px}
+  .about-photo-back,.about-photo-front{height:420px}
+  .serif-logo{font-size:40px}
+  .wide-photo{height:300px}
+  .bio-card{padding:26px 22px}
+  .big-cta{padding:44px 26px;border-radius:32px}
+  .cta-buttons a{width:100%;justify-content:center}
+  .hub-detail{padding:30px 24px}
+  .review-form{padding:27px 22px}
+  .footer{padding:60px 0 52px}
+  .social-big{gap:6px;margin-bottom:28px}
+  .center-heading .rule{display:none}
+  .lightbox-nav{width:44px;height:44px}
+  .lightbox-nav.prev{left:8px}.lightbox-nav.next{right:8px}
+  .nav-brand span{font-size:12.5px;letter-spacing:2.4px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none;filter:none}
+}

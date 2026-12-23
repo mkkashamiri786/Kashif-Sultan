@@ -1,0 +1,12 @@
+BOTTOM NAVIGATION
+=================
+
+HTML file : sections/bottom-nav/bottom-nav.html
+Design    : css/22-bottom-nav.css
+
+Neeche floating pill menu hai: Home, Projects,
+center mein gol </> button (home/top), Gallery, Contact.
+Skills bottom nav mein nahi hai — wo sirf upar
+three-line (☰) menu mein hai.
+Jo section screen par ho, wohi item highlight hota hai.
+Item ka naam/icon change karna ho to HTML file edit karein.

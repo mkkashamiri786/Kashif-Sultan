@@ -1,0 +1,7 @@
+# Muhammad Kashif Sultan — Shaheen TV Developers
+# Domain milne par YOUR-DOMAIN.com ko apne asal domain se badlein
+# (ya domain mujhe bhejein, main badal dunga). Tafseel: SEO-GUIDE-ROMAN-URDU.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

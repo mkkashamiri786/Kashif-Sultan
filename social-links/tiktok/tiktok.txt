@@ -1,0 +1,9 @@
+TIKTOK
+======
+
+Platform: TikTok
+Link    : https://www.tiktok.com/@mk_kashmiri_786
+
+Link change karna ho to sections/contact/contact.html (footer icons),
+sections/quote/quote.html aur sections/cta/cta.html mein
+purana link dhoondh kar naya likh dein.
